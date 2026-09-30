@@ -7,4 +7,5 @@ minimumReleaseAgeExclude:
   - lodash@4.17.24
   - adm-zip@0.6.0
 overrides:
+  brace-expansion@>=4.0.0 <5.0.12: '5.0.12'
   adm-zip@<0.6.0: ^0.6.0
