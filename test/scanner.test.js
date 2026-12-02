@@ -25,6 +25,7 @@ describe("scanDirectorySync", () => {
       "ignored.js",
       "sub/c.markdown",
       "sub/deep/d.pdf",
+      "sub/talk.srt",
       "sub/node_modules/pkg/nested.md",
       "node_modules/pkg/readme.md",
       "drafts/e.md",
@@ -56,6 +57,7 @@ describe("scanDirectorySync", () => {
       "sub/c.markdown",
       "sub/deep/d.pdf",
       "sub/link/linked.md",
+      "sub/talk.srt",
     ]);
   });
 
